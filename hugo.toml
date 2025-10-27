@@ -1,0 +1,55 @@
+baseURL = 'https://tagg-lee.github.io/obsidian.kr/'
+languageCode = 'ko-kr'
+title = 'My Hugo Blog'
+theme = 'PaperMod'
+
+[params]
+  description = "Hugo 블로그에 오신 것을 환영합니다"
+  author = "Your Name"
+
+  # PaperMod 테마 설정
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowWordCount = true
+  ShowRssButtonInSectionTermList = true
+  UseHugoToc = true
+  disableSpecial1stPost = false
+  disableScrollToTop = false
+  comments = false
+  hidemeta = false
+  hideSummary = false
+  showtoc = true
+  tocopen = true
+
+  [params.homeInfoParams]
+    Title = "Hugo 블로그에 오신 것을 환영합니다"
+    Content = "PaperMod 테마로 만든 Hugo 정적 사이트입니다."
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/tagg-lee"
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "Posts"
+    url = "/posts/"
+    weight = 10
+
+  [[menu.main]]
+    identifier = "tags"
+    name = "Tags"
+    url = "/tags/"
+    weight = 20
+
+  [[menu.main]]
+    identifier = "search"
+    name = "Search"
+    url = "/search/"
+    weight = 30
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
